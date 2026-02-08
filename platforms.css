@@ -1,0 +1,89 @@
+/* Reset default margin and padding */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f7f7f7;
+    color: #333;
+}
+
+/* Dashboard Styling */
+.dashboard {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.dashboard h1 {
+    font-size: 2rem;
+    margin-bottom: 30px;
+}
+
+/* Social Icons Layout */
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* Individual Icon Styling */
+.icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width:200px;
+    height: 200px;
+    border-radius: 50%;
+    background-color: #333;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease-in-out;
+}
+
+.icon img {
+    width: 100px;
+    height: 100px;
+}
+
+.icon:hover {
+    transform: scale(1.1);
+    box-shadow: 0px 8px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* Custom Icon Colors */
+.whatsapp {
+    background-color: #25D366;
+    
+}
+
+.facebook {
+    background-color: #3b5998;
+}
+
+.linkedin {
+    background-color: #0077b5;
+}
+
+.instagram {
+    background-color: #E4405F;
+}
+
+.snapchat {
+    background-color: #FFFC00;
+}
+
+.twitter {
+    background-color: #1DA1F2;
+}
+
+.youtube {
+    background-color: #FF0000;
+}
+
+.tiktok {
+    background-color: #010101;
+}

@@ -1,0 +1,42 @@
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>Share Modal Pop Up</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="stylesheet" href="search.css">
+</head>
+<body>
+  <input type="checkbox" name="" id="pop">
+  <label for="pop" class="modalbtn">Share Modal</label>
+    <div class="container">
+      <div class="modal">
+        <div class="menu">
+          <span class="text">Share Modal</span>
+          <label for="pop" class="close"><i class="fa fa-close"></i></label>
+        </div>
+      </div>
+      <div class="link">
+        <span>Share the file via</span>
+        <div class="links">
+          <li class="icons"><i class="fa fa-facebook-f"></i>
+           <a href="https://www.facebook.com/" target="_blank" class="icon facebook"></a></li>
+          <li class="icons"><i class="fa fa-twitter"></i></li>
+          <li class="icons"><i class="fa fa-instagram"></i></li>
+          <li class="icons"><i class="fa fa-whatsapp"></i></li>
+          <li class="icons"><i class="fa fa-linkedin"></i></li>
+        </div>
+        <div class="box">
+          <p>Or Copy link</p>
+          <i class="fa fa-link"></i><input type="text" class="text" value="https://example/share.com" id="myInput">
+          <button type="button" class="button" onclick="myFunction()">Copy</button>
+        </div>
+      </div>
+    </div>
+
+      <script src="search.js"></script>
+
+</body>
+</html>

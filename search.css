@@ -1,0 +1,159 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+::selection{
+  background: #bef4d2;
+}
+body{
+  background: #3498db;
+}
+.container{
+  position: absolute;
+  top: -100%;
+  left: 50%;
+  transform: translate(-50%,-50%);
+  background: #fff;
+  padding: 25px;
+  width: 100%;
+  border-radius: 15px;
+  max-width: 380px;
+  opacity: 0;
+  pointer-events: none;
+  transition: all 0.3s ease;
+}
+.container .menu{
+  display: flex;
+  justify-content: space-between;
+}
+.menu .text{
+  font-size: 22px;
+  font-weight: 600;
+}
+.menu .close{
+  width: 30px;
+  height: 30px;
+  background: #ecf0f1;
+  text-align: center;
+  line-height: 30px;
+  border-radius: 50px;
+  color: #95a5a6;
+  cursor: pointer;
+}
+.link{
+  margin: 20px 0;
+}
+.link span{
+  font-size: 18px;
+}
+.link .icons{
+  margin: 0 20px;
+}
+.link .icons{
+  display: inline-block;
+  width: 50px;
+  height: 50px;
+  border: 1px solid #95a5a6;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 50px;
+  margin: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+.links .icons i.fa-facebook-f{
+  color: #4267B2;
+}
+.links .icons i.fa-twitter{
+  color: #1DA1F2;
+}
+.links .icons i.fa-instagram{
+  color: #FD1D1D;
+}
+.links .icons i.fa-whatsapp{
+  color: #25D366;
+}
+.links .icons i.fa-linkedin{
+  color: #0077B5;
+}
+.links .icons:nth-child(1):hover{
+  background: #4267B2;
+}
+.links .icons:nth-child(2):hover{
+  background: #1DA1F2;
+}
+.links .icons:nth-child(3):hover{
+  background: #FD1D1D;
+}
+.links .icons:nth-child(4):hover{
+  background: #25D366;
+}
+.links .icons:nth-child(5):hover{
+  background: #0077B5;
+}
+.links .icons:hover i{
+  color: #fff;
+}
+.box p{
+  margin-bottom: 10px;
+}
+.box i.fa-link{
+  color: #4267B2;
+  padding-right: 10px;
+}
+.box input{
+  max-width: 220px;
+  width: 100%;
+  height: 32px;
+  border: 1px solid #ddd;
+  padding: 0 10px;
+  outline: none;
+  color: #444;
+  margin-right: 5px;
+}
+.box button{
+  width: 90px;
+  height: 34px;
+  position: absolute;
+  outline: none;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  background: #3498db;
+  font-size: 15px;
+  color: #fff;
+  transition: all 0.3s ease;
+}
+.box button:hover{
+  background: #4267B2;
+}
+#pop:checked ~ .container{
+  top: 50%;
+  opacity: 1;
+  pointer-events: auto;
+}
+#pop:checked ~ .modalbtn{
+  opacity: 0;
+}
+.modalbtn{
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%,-50%);
+  font-size: 18px;
+  background: #fff;
+  padding: 10px 20px;
+  color: #4267B2;
+  border-radius: 8px;
+  transition: 0.3s ease;
+  cursor: pointer;
+  opacity: 1;
+}
+.modalbtn:hover{
+  color: #0077B5;
+}
+input[type="checkbox"]{
+  display: none;
+}

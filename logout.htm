@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Account Dashboard</title>
+  <link rel="stylesheet" href="loguot.css">
+</head>
+<body>
+
+  <div class="dashboard-container">
+    <header class="dashboard-header">
+      <h1>Welcome to Your Dashboard</h1>
+      <button class="logout-btn" onclick="logout()">Logout</button>
+    </header>
+
+    <main class="dashboard-content">
+      <p>Here is your account information and dashboard content.</p>
+      <!-- More content can be added here -->
+    </main>
+  </div>
+
+  <script>
+    function logout() {
+      // For demo purposes, simulate logout by redirecting to the login page
+      alert("Logging out...");
+      window.location.href = "homepage.html";  // Redirect to login page (update the URL as needed)
+    }
+  </script>
+
+</body>
+</html>
